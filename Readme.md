@@ -1,0 +1,2 @@
+# Day 2: EPOLL
+This project implements asyncronouns emission(await) of data that wake-ups on certain events like network request received, file write, inter process data reception and keyboard input received from the file descriptors.
